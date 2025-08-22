@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Key Press Example</title>
+    <style>
+        /* Add your CSS styles here */
+    </style>
+</head>
+<body>
+
+    <input type="text" id="textInput" placeholder="Press Enter">
+    <button id="submitButton">Submit</button>
+
+    <script>
+        // Add your JavaScript code here
+        document.getElementById("textInput").addEventListener("keyup", function(event) {
+            // Check if the Enter key (key code 13) is pressed
+            if (event.key === "Enter") {
+                // Trigger the button click or any other action
+                document.getElementById("submitButton").click();
+            }
+        });
+
+        document.getElementById("submitButton").addEventListener("click", function() {
+            // Your action when the button is clicked
+            alert("Button clicked!");
+            // Add your other actions here
+        });
+    </script>
+
+</body>
+</html>

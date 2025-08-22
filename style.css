@@ -1,0 +1,107 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    width: 350px;
+    border-radius: 1rem;
+    background-image: linear-gradient(to bottom right, red, yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.search {
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 20px;
+}
+#input {
+    border: none;
+    border-radius: 1rem;
+    margin-right: 20px;
+    padding: 5px 20px;
+    font-size: 16px;
+}
+#search-icon {
+    background-color: white;
+    padding: 10px;
+    width: 25px;
+    border-radius: 500px;
+    cursor: pointer;
+}
+.details {
+    visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+#obostha {
+    height: 130px;
+}
+#temp-text {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 45px;
+}
+#city-name {
+    text-align: center;
+    width: 100%;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+.details2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+.humidity {
+   
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#humidity-img {
+    width: 30px;
+    margin-right: 5px;
+}
+#humidity-smaller-text {
+    text-align: center;
+    width: 100%;
+}
+#humidity-text {
+    font-size: 20px;
+}
+.wind-speed {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#wind-speed-img {
+    width: 30px;
+    margin-right: 5px;
+}
+#wind-speed-text {
+    font-size: 20px;
+}
+#wind-speed-smaller-text {
+    width: 100%;
+    text-align: center;
+}
